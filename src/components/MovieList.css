@@ -1,0 +1,6 @@
+.movies {
+  display: flex;
+  flex-wrap: wrap;
+  width: 90%;
+  margin: 32px auto;
+}
