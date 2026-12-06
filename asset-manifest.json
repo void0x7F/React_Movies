@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/React_Movies/static/css/main.5a2dbc79.css",
+    "main.js": "/React_Movies/static/js/main.b0a927ae.js",
+    "static/js/453.3b1f2f2d.chunk.js": "/React_Movies/static/js/453.3b1f2f2d.chunk.js",
+    "index.html": "/React_Movies/index.html",
+    "main.5a2dbc79.css.map": "/React_Movies/static/css/main.5a2dbc79.css.map",
+    "main.b0a927ae.js.map": "/React_Movies/static/js/main.b0a927ae.js.map",
+    "453.3b1f2f2d.chunk.js.map": "/React_Movies/static/js/453.3b1f2f2d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5a2dbc79.css",
+    "static/js/main.b0a927ae.js"
+  ]
+}
