@@ -17,3 +17,26 @@
   justify-content: space-around;
   align-items: center;
 }
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 11%;
+}
+
+.btn {
+  margin: 1px;
+  padding: 8px 16px;
+  background-color: #006e81;
+  color: #fff;
+  border: solid 1px #006e81;
+  border-radius: 8px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.current-page {
+  background-color: white;
+  color: #006e81;
+  font-weight: bold;
+}
